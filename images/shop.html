@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>STEP LAB</title>
+</head>
+<body>
+    <header>
+
+        <div class="logo">
+            <h2>STEP LAB.</h2>
+            <p>THE ART OF EVERYDAY SNEAKERS.</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            
+       
+        </nav>
+
+        <div class="header-actions">
+
+            <div class="search-box">
+                <input type="text" placeholder="Search sneakers...">
+                <button type="button">⌕</button>
+            </div>
+
+        <a href="cart.html" class="bag">
+            <svg xmlns="http://www.w3.org/2000/svg"
+            width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round">
+                <path d="M5 8h14l1 13H4L5 8Z"></path>
+                <path d="M9 8a3 3 0 0 1 6 0"></path>
+            </svg>
+            <span class="bag-count">0</span>
+        </a>
+
+        </div>
+
+    </header>
+
+    <section class="shop-intro">
+
+        <p>STEP LAB / COLLECTION</p>
+
+        <h1>OUR COLLECTION.</h1>
+
+        <p>
+            Discover our selection of sneakers
+            designed for everyday style.
+        </p>
+
+    </section>
+
+    <section class="categories">
+
+        <button class="active">All Sneakers</button>
+        <button>Running</button>
+        <button>Casual</button>
+        <button>Classic</button>
+        <button>Luxury</button>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+
+    <section class="products">
+
+        <div class="product-card">
+
+            <img src="images/shoe2-removebg-preview.png" alt="Nike Air Max">
+
+            <p class="product-category">RUNNING</p>
+
+            <h3>Nike Air Max</h3>
+
+            <p class="price">$120.00</p>
+
+            <button class="product-btn" onclick="productModal.showModal()">
+    VIEW PRODUCT
+</button>
+<dialog id="productModal" class="product-modal">
+
+    <button class="close-btn" onclick="productModal.close()">×</button>
+
+    <img src="images/4ways.png" alt="Nike Air Max">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Nike Air Max</h2>
+
+    <p class="price">$120.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+
+        <div class="product-card">
+
+            <img src="images/shoe22 (1).png" alt="Adidas Samba">
+
+            <p class="product-category">CASUAL</p>
+
+            <h3>Adidas Samba</h3>
+
+            <p class="price">$95.00</p>
+
+             <button class="product-btn" onclick="productModal2.showModal()">
+    VIEW PRODUCT
+</button>
+<dialog id="productModal2" class="product-modal">
+
+    <button class="close-btn" onclick="productModal2.close()">×</button>
+
+    <img src="images/4ways2.png">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Adidas Samba</h2>
+
+    <p class="price">$95.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+
+        <div class="product-card">
+
+            <img src="images/shoe3 (1).png" alt="Nike Dunk Low">
+
+            <p class="product-category">CLASSIC</p>
+
+            <h3>Nike Dunk Low</h3>
+
+            <p class="price">$110.00</p>
+
+            <button class="product-btn" onclick="productModal3.showModal()">
+    VIEW PRODUCT
+</button>
+<dialog id="productModal3" class="product-modal">
+
+    <button class="close-btn" onclick="productModal3.close()">×</button>
+
+    <img src="images/4ways3.png" alt="Nike Air Max">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Nike Air Max</h2>
+
+    <p class="price">$120.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+
+        <div class="product-card">
+
+            <img src="images/shoe4 (1).png" alt="New Balance 550">
+
+            <p class="product-category">CASUAL</p>
+
+            <h3>New Balance 550</h3>
+
+            <p class="price">$115.00</p>
+
+             <button class="product-btn" onclick="productModal4.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal4" class="product-modal">
+
+    <button class="close-btn" onclick="productModal4.close()">×</button>
+
+    <img src="images/4ways4.png" alt="Nike Air Max">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Nike Air Max</h2>
+
+    <p class="price">$120.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+
+        <div class="product-card">
+
+            <img src="images/shoe5 (1).png" alt="Nike Air Force 1">
+
+            <p class="product-category">CLASSIC</p>
+
+            <h3>Nike Air Force 1</h3>
+
+            <p class="price">$100.00</p>
+
+            <button class="product-btn" onclick="productModal5.showModal()">
+           VIEW PRODUCT
+            </button>
+<dialog id="productModal5" class="product-modal">
+
+    <button class="close-btn" onclick="productModal5.close()">×</button>
+
+    <img src="images/4ways5.png" alt="Nike Air Max">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Nike Air Force 1</h2>
+
+    <p class="price">$100.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+
+        <div class="product-card">
+
+            <img src="images/shoe6 (1).png" alt="Adidas Ultraboost">
+
+            <p class="product-category">RUNNING</p>
+
+            <h3>Adidas Ultraboost</h3>
+
+            <p class="price">$140.00</p>
+
+            <button class="product-btn" onclick="productModal6.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal6" class="product-modal">
+
+    <button class="close-btn" onclick="productModal6.close()">×</button>
+
+    <img src="images/4ways6.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Adidas Ultraboost</h2>
+
+    <p class="price">$140.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe7.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">RUNNING</p>
+
+            <h3>Nike Air Max Red</h3>
+
+            <p class="price">$120.00</p>
+
+            <button class="product-btn" onclick="productModal7.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal7" class="product-modal">
+
+    <button class="close-btn" onclick="productModal7.close()">×</button>
+
+    <img src="images/01_Nike_Air_Max_2017_Red_White_4views.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Nike Air Max Red</h2>
+
+    <p class="price">$120.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe8.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">CASUAL</p>
+
+            <h3>Adidas Campus Green</h3>
+
+            <p class="price">$190.00</p>
+
+            <button class="product-btn" onclick="productModal8.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal8" class="product-modal">
+
+    <button class="close-btn" onclick="productModal8.close()">×</button>
+
+    <img src="images/02_Adidas_Campus_Dark_Green_White_4views.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNIN</p>
+
+    <h2>Adidas Campus Green</h2>
+
+    <p class="price">$190.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe9.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">RUNNING</p>
+
+            <h3>HOKA Clifton</h3>
+
+            <p class="price">$100.00</p>
+
+            <button class="product-btn" onclick="productModal9.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal9" class="product-modal">
+
+    <button class="close-btn" onclick="productModal9.close()">×</button>
+
+    <img src="images/shoe19" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>HOKA Clifton</h2>
+
+    <p class="price">$100.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe10.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">CASUAL</p>
+
+            <h3>Saucony Shadow 6000</h3>
+
+            <p class="price">$135.00</p>
+
+            <button class="product-btn" onclick="productModal10.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal10" class="product-modal">
+
+    <button class="close-btn" onclick="productModal10.close()">×</button>
+
+    <img src="images/04_Saucony_Shadow_5000_4views.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Saucony Shadow 6000</h2>
+
+    <p class="price">$135.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe11.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">CLASSIC</p>
+
+            <h3>Travis Scott Air Jordan 1 Low</h3>
+
+            <p class="price">$400.00</p>
+
+            <button class="product-btn" onclick="productModal11.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal11" class="product-modal">
+
+    <button class="close-btn" onclick="productModal11.close()">×</button>
+
+    <img src="images/05_Travis_Scott_Jordan_1_Low_Reverse_Mocha_4views.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Travis Scott Air Jordan 1 Low</h2>
+
+    <p class="price">$400.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe12.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">CLASSIC</p>
+
+            <h3>Adidas Forum Low</h3>
+
+            <p class="price">$140.00</p>
+
+            <button class="product-btn" onclick="productModal12.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal12" class="product-modal">
+
+    <button class="close-btn" onclick="productModal12.close()">×</button>
+
+    <img src="images/06_Adidas_Forum_Low_White_Royal_Blue_4views.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Adidas Forum Low</h2>
+
+    <p class="price">$140.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe13.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">CASUAL</p>
+
+            <h3>Black High-Top Sneaker</h3>
+
+            <p class="price">$175.00</p>
+
+            <button class="product-btn" onclick="productModal13.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal13" class="product-modal">
+
+    <button class="close-btn" onclick="productModal13.close()">×</button>
+
+    <img src="images/07_Black_High_Top_Canvas_Sneaker_4views.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Black High-Top Sneaker</h2>
+
+    <p class="price">$175.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe14.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">LUXURY</p>
+
+            <h3>D&G King of Love</h3>
+
+            <p class="price">$300.00</p>
+
+            <button class="product-btn" onclick="productModal14.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal14" class="product-modal">
+
+    <button class="close-btn" onclick="productModal14.close()">×</button>
+
+    <img src="images/08_Dolce_Gabbana_Portofino_White_Yellow_4views.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>D&G King of Love</h2>
+
+    <p class="price">$300.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe15.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">CASUAL</p>
+
+            <h3>CDG Play Converse</h3>
+
+            <p class="price">$200.00</p>
+
+            <button class="product-btn" onclick="productModal15.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal15" class="product-modal">
+
+    <button class="close-btn" onclick="productModal15.close()">×</button>
+
+    <img src="images/4ways15.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>CDG Play Converse</h2>
+
+    <p class="price">$200.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe16.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">RUNNING</p>
+
+            <h3>On Cloud 5 Beige</h3>
+
+            <p class="price">$210.00</p>
+
+            <button class="product-btn" onclick="productModal16.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal16" class="product-modal">
+
+    <button class="close-btn" onclick="productModal16.close()">×</button>
+
+    <img src="images/4ways16.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>On Cloud 5 Beige</h2>
+
+    <p class="price">$210.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe17.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">RUNNING</p>
+
+            <h3>On Cloud 5 Black</h3>
+
+            <p class="price">$210.00</p>
+
+            <button class="product-btn" onclick="productModal17.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal17" class="product-modal">
+
+    <button class="close-btn" onclick="productModal17.close()">×</button>
+
+    <img src="images/4ways17.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>On Cloud 5 Black</h2>
+
+    <p class="price">$210.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        <div class="product-card">
+
+            <img src="images/shoe18.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">LUXURY</p>
+
+            <h3>Philipp Plein Low-Top</h3>
+
+            <p class="price">$320.00</p>
+
+            <button class="product-btn" onclick="productModal18.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal18" class="product-modal">
+
+    <button class="close-btn" onclick="productModal18.close()">×</button>
+
+    <img src="images/4ways18.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Philipp Plein Low-Top</h2>
+
+    <p class="price">$320.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        
+        <div class="product-card">
+
+            <img src="images/shoe19.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">LUXURY</p>
+
+            <h3>Nike Air Pegasus+ 29</h3>
+
+            <p class="price">$420.00</p>
+
+            <button class="product-btn" onclick="productModal19.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal19" class="product-modal">
+
+    <button class="close-btn" onclick="productModal19.close()">×</button>
+
+    <img src="images/4ways19.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">RUNNING</p>
+
+    <h2>Nike Air Pegasus+ 29</h2>
+
+    <p class="price">$420.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        
+        <div class="product-card">
+
+            <img src="images/shoe20.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">Lifestyle</p>
+
+            <h3>Nike Air Monarch White/Grey</h3>
+
+            <p class="price">$260.00</p>
+
+            <button class="product-btn" onclick="productModal20.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal20" class="product-modal">
+
+    <button class="close-btn" onclick="productModal20.close()">×</button>
+
+    <img src="images/4ways20.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">Lifestyle</p>
+
+    <h2>Nike Air Monarch White/Grey</h2>
+
+    <p class="price">$260.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        
+        <div class="product-card">
+
+            <img src="images/shoe21.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">Casual</p>
+
+            <h3>Nike Dunk Low Game Royal</h3>
+
+            <p class="price">$200.00</p>
+
+            <button class="product-btn" onclick="productModal21.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal21" class="product-modal">
+
+    <button class="close-btn" onclick="productModal21.close()">×</button>
+
+    <img src="images/4ways21.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">Casual</p>
+
+    <h2>Nike Dunk Low Game Royal</h2>
+
+    <p class="price">$200.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        
+        <div class="product-card">
+
+            <img src="images/shoe22 (2).png" alt="Adidas Ultraboost">
+
+            <p class="product-category">Casual</p>
+
+            <h3>Pink Floral Slip-On Sneakers</h3>
+
+            <p class="price">$150.00</p>
+
+            <button class="product-btn" onclick="productModal22.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal22" class="product-modal">
+
+    <button class="close-btn" onclick="productModal22.close()">×</button>
+
+    <img src="images/4ways22.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">Casual</p>
+
+    <h2>Pink Floral Slip-On Sneakers</h2>
+
+    <p class="price">$150.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        
+        <div class="product-card">
+
+            <img src="images/shoe23.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">Lifestyle</p>
+
+            <h3>Philipp Plein Skull Graphic Sneakers</h3>
+
+            <p class="price">$280.00</p>
+
+            <button class="product-btn" onclick="productModal23.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal23" class="product-modal">
+
+    <button class="close-btn" onclick="productModal23.close()">×</button>
+
+    <img src="images/4ways23.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">Lifestyle</p>
+
+    <h2>Philipp Plein Skull Graphic Sneakers</h2>
+
+    <p class="price">$280.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+
+        
+        <div class="product-card">
+
+            <img src="images/shoe24.png" alt="Adidas Ultraboost">
+
+            <p class="product-category">LUXURY</p>
+
+            <h3>Gucci GG Supreme Pink Sneakers</h3>
+
+            <p class="price">$500.00</p>
+
+            <button class="product-btn" onclick="productModal24.showModal()">
+            VIEW PRODUCT
+            </button>
+<dialog id="productModal24" class="product-modal">
+
+    <button class="close-btn" onclick="productModal24.close()">×</button>
+
+    <img src="images/4ways24.png" alt="Adidas Ultraboost">
+
+    <p class="product-category">Luxury</p>
+
+    <h2>Gucci GG Supreme Pink Sneakers</h2>
+
+    <p class="price">$500.00</p>
+
+    <button class="product-btn">ADD TO CART</button>
+
+</dialog>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <h2>STEP LAB.</h2>
+        <p>THE ART OF EVERYDAY SNEAKERS.</p>
+        <p>© 2026 STEP LAB. ALL RIGHTS RESERVED.</p>
+    </footer>
+</body>
+</html>
